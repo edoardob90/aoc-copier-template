@@ -1,0 +1,66 @@
+# Settings
+_min_copier_version: "9.0"
+_subdirectory: aoc_template
+_exclude:
+  - .DS_Store
+_tasks:
+  - [
+      "python3",
+      "{{ _copier_conf.src_path }}/download.py",
+      "{{year}}",
+      "{{day}}",
+      "{% if not year_dir %}--no-year-dir{% else %}--year-dir{% endif %}",
+    ]
+
+# Questions
+year:
+  type: str
+  choices:
+    - "2025"
+    - "2024"
+    - "2023"
+    - "2022"
+    - "2021"
+    - "2020"
+    - "2019"
+    - "2018"
+    - "2017"
+    - "2016"
+    - "2015"
+
+day:
+  type: int
+  choices:
+    - 1
+    - 2
+    - 3
+    - 4
+    - 5
+    - 6
+    - 7
+    - 8
+    - 9
+    - 10
+    - 11
+    - 12
+    - 13
+    - 14
+    - 15
+    - 16
+    - 17
+    - 18
+    - 19
+    - 20
+    - 21
+    - 22
+    - 23
+    - 24
+    - 25
+
+year_dir:
+  type: bool
+  default: false
+
+puzzle_name:
+  type: str
+  default: ""
